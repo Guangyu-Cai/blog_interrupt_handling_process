@@ -1,6 +1,6 @@
 # Interrupt Handling Process
 
-> [中文版](READNE_CN.md)
+> [中文版](README_CN.md)
 
 ## 1. Overview
 
